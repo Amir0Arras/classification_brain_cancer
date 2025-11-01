@@ -1,0 +1,17 @@
+# Ignorer l'environnement virtuel
+venv_tf/
+
+# Ignorer les fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Ignorer les modèles et fichiers volumineux
+*.h5
+*.pkl
+
+# Ignorer le dataset complet (ici Brain_Tumor_Split)
+Brain_Tumor_Split/
+
+# Optionnel : fichiers temporaires ou logs
+*.log
+.DS_Store
